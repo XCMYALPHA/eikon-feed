@@ -2,15 +2,49 @@
   "version": 1,
   "looks": [
     {
+      "id": "g7x",
+      "name": "G7X",
+      "summary": "Compact-camera flash at night: warm glowing skin, the room dropping to black behind you, deep blacks and crisp detail.",
+      "image": "https://xcmyalpha.github.io/eikon-feed/looks/g7x.jpg",
+      "tags": [
+        "Flash",
+        "Night out"
+      ],
+      "settings": {
+        "look": "G7X",
+        "strength": 1,
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "warmth": 0,
+        "bloom": 0,
+        "halation": 0,
+        "grain": 0,
+        "softness": 0,
+        "grainStyle": "Fine"
+      }
+    },
+    {
       "id": "phantom",
       "name": "Phantom",
       "summary": "One hard light falling into black, heavy grain, cool shadows. Best on a plain dark backdrop.",
       "image": "https://xcmyalpha.github.io/eikon-feed/looks/phantom.jpg",
-      "tags": ["Portrait", "Editorial"],
+      "tags": [
+        "Portrait",
+        "Editorial"
+      ],
       "settings": {
-        "look": "Phantom", "strength": 1,
-        "exposure": 0, "contrast": 0, "saturation": 0, "warmth": 0,
-        "bloom": 0, "halation": 0, "grain": 0, "softness": 0, "grainStyle": "800"
+        "look": "Phantom",
+        "strength": 1,
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "warmth": 0,
+        "bloom": 0,
+        "halation": 0,
+        "grain": 0,
+        "softness": 0,
+        "grainStyle": "800"
       }
     },
     {
@@ -18,11 +52,22 @@
       "name": "Flash Night",
       "summary": "Direct-flash party shots: punchy color, warm skin, gritty grain.",
       "image": "https://xcmyalpha.github.io/eikon-feed/looks/flash-night.jpg",
-      "tags": ["Friends", "Night"],
+      "tags": [
+        "Friends",
+        "Night"
+      ],
       "settings": {
-        "look": "Disposable", "strength": 1,
-        "exposure": -0.05, "contrast": 0.12, "saturation": 0.08, "warmth": 0.1,
-        "bloom": 0.1, "halation": 0.15, "grain": 0.2, "softness": 0, "grainStyle": "800"
+        "look": "Disposable",
+        "strength": 1,
+        "exposure": -0.05,
+        "contrast": 0.12,
+        "saturation": 0.08,
+        "warmth": 0.1,
+        "bloom": 0.1,
+        "halation": 0.15,
+        "grain": 0.2,
+        "softness": 0,
+        "grainStyle": "800"
       }
     },
     {
@@ -30,11 +75,22 @@
       "name": "Faded Film",
       "summary": "Soft, washed-out film with lifted blacks and gentle grain.",
       "image": "https://xcmyalpha.github.io/eikon-feed/looks/faded-film.jpg",
-      "tags": ["Everyday", "Film"],
+      "tags": [
+        "Everyday",
+        "Film"
+      ],
       "settings": {
-        "look": "Pastel 400", "strength": 1,
-        "exposure": 0.05, "contrast": -0.12, "saturation": -0.1, "warmth": 0.1,
-        "bloom": 0.15, "halation": 0, "grain": 0.3, "softness": 0.2, "grainStyle": "35mm"
+        "look": "Pastel 400",
+        "strength": 1,
+        "exposure": 0.05,
+        "contrast": -0.12,
+        "saturation": -0.1,
+        "warmth": 0.1,
+        "bloom": 0.15,
+        "halation": 0,
+        "grain": 0.3,
+        "softness": 0.2,
+        "grainStyle": "35mm"
       }
     }
   ]
