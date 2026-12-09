@@ -25,6 +25,29 @@
       }
     },
     {
+      "id": "dark-aesthetic",
+      "name": "Dark Aesthetic",
+      "summary": "Moody and muted: true deep blacks with open midtones, quiet greys, and rich burgundy reds and warm browns.",
+      "image": "https://xcmyalpha.github.io/eikon-feed/looks/dark-aesthetic.jpg",
+      "tags": [
+        "Moody",
+        "Muted"
+      ],
+      "settings": {
+        "look": "Dark Aesthetic",
+        "strength": 1,
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "warmth": 0,
+        "bloom": 0,
+        "halation": 0,
+        "grain": 0,
+        "softness": 0,
+        "grainStyle": "Fine"
+      }
+    },
+    {
       "id": "phantom",
       "name": "Phantom",
       "summary": "One hard light falling into black, heavy grain, cool shadows. Best on a plain dark backdrop.",
