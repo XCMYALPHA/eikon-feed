@@ -48,6 +48,29 @@
       }
     },
     {
+      "id": "afterimage",
+      "name": "Afterimage",
+      "summary": "Faded film portraits: matte blacks, oxblood and olive, cream whites. Turn on Trails in the camera and move for the ghosted smear.",
+      "image": "https://xcmyalpha.github.io/eikon-feed/looks/afterimage.jpg",
+      "tags": [
+        "Film",
+        "Motion"
+      ],
+      "settings": {
+        "look": "Afterimage",
+        "strength": 1,
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "warmth": 0,
+        "bloom": 0,
+        "halation": 0,
+        "grain": 0,
+        "softness": 0,
+        "grainStyle": "35mm"
+      }
+    },
+    {
       "id": "phantom",
       "name": "Phantom",
       "summary": "One hard light falling into black, heavy grain, cool shadows. Best on a plain dark backdrop.",
