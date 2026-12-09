@@ -48,16 +48,16 @@
       }
     },
     {
-      "id": "afterimage",
-      "name": "Afterimage",
+      "id": "ghost",
+      "name": "Ghost",
       "summary": "Faded film portraits: matte blacks, oxblood and olive, cream whites. Turn on Trails in the camera and move for the ghosted smear.",
-      "image": "https://xcmyalpha.github.io/eikon-feed/looks/afterimage.jpg",
+      "image": "https://xcmyalpha.github.io/eikon-feed/looks/ghost.jpg",
       "tags": [
         "Film",
         "Motion"
       ],
       "settings": {
-        "look": "Afterimage",
+        "look": "Ghost",
         "strength": 1,
         "exposure": 0,
         "contrast": 0,
