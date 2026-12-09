@@ -71,6 +71,29 @@
       }
     },
     {
+      "id": "filmsburn",
+      "name": "FilmsBurn",
+      "summary": "Golden-hour film: everything toned amber, soft lifted blacks, and an orange light leak burning in from the edge.",
+      "image": "https://xcmyalpha.github.io/eikon-feed/looks/filmsburn.jpg",
+      "tags": [
+        "Film",
+        "Golden hour"
+      ],
+      "settings": {
+        "look": "FilmsBurn",
+        "strength": 1,
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "warmth": 0,
+        "bloom": 0,
+        "halation": 0,
+        "grain": 0,
+        "softness": 0,
+        "grainStyle": "35mm"
+      }
+    },
+    {
       "id": "phantom",
       "name": "Phantom",
       "summary": "One hard light falling into black, heavy grain, cool shadows. Best on a plain dark backdrop.",
